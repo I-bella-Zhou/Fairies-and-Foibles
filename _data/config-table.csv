@@ -1,6 +1,10 @@
 field,display_name
+objectid,Object ID
+filename,File Name
 title,Title
 country of origin,Country of Origin
+latitude,Origin Latitude
+longitude,Origin Longitude
 source,Source
 date,Date of Publication
 author,Author
@@ -11,3 +15,4 @@ subject,Subjects
 format,Format
 type,Type
 identifier,Identifier
+notes,Notes
