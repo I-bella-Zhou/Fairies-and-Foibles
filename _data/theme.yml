@@ -110,7 +110,7 @@ font-cdn: <link href="https://fonts.googleapis.com/css2?family=Bentham&display=s
 #   icon-image: image
 #   icon-audio: soundwave
 #   icon-video: film
-#   icon-pdf: file-pdf
+   icon-pdf: file-pdf
 #   icon-record: file-text
 #   icon-compound-object: collection
 #   icon-multiple: postcard
