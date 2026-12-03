@@ -11,3 +11,7 @@ This digital library is a collection of these tales, a fruitful gathering of rei
 For more context on why fairy tales are important in the present, check out the following interview with [Yale University Press](https://yalebooks.yale.edu/2026/04/20/are-fairy-tales-the-missing-puzzle-piece-to-hope/).
 
 {% include feature/pdf.html objectid="./assets/pdf/yale_fairy_hope.pdf" width="75" %}
+
+Consider, too, this Ted Talk:
+
+{% include feature/video.html objectid="https://www.youtube.com/watch?v=Jit32hKZ-BM.mp4" width="75"%}
