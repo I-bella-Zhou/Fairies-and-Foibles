@@ -12,6 +12,6 @@ For more context on why fairy tales are important in the present, check out the 
 
 {% include feature/pdf.html objectid="./assets/pdf/yale_fairy_hope.pdf" width="75" %}
 
-Consider, too, this Ted Talk:
+Consider, too, this Ted Talk, [Transforming Our Understanding of Fairy Tales | Anne Duggan | TEDxWayneStateU](https://www.youtube.com/watch?v=Jit32hKZ-BM):
 
 {% include feature/video.html objectid="https://www.youtube.com/watch?v=Jit32hKZ-BM.mp4" width="75"%}
