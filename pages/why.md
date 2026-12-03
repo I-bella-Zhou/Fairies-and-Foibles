@@ -1,10 +1,13 @@
 ---
 title: Why Fairy Tales?
 layout: page
-permalink: /metaprofile.html
+permalink: /why.html
 ---
 ## Why Fairy Tales?
-The [Library of Congress](https://www.loc.gov/aba/pcc/taskgroup/Metadata-Application-Profiles.html) defines a Metadata Application Profile (MAP) as "a set of recorded decisions about a shared data target for a given community. MAPs declare what models are employed (what types of entities will be described and how they relate to each other), what controlled vocabularies are used, the cardinality of fields/properties (what fields are required and which fields have a cap on the number of times they can be used), data types for string values, and guiding text/scope notes for consistent use of fields/properties."
+While completing my BA in English literature at Columbia University, I took a course called Absent Mothers, Wicked Stepmothers. Incoporating a feminist perspective, the seminar explored the dual nature of fairy tales: they were used to enforce heteropatriarchical gender norms, while also providing a storytelling space particularized within the realm of women of children. Though I was certainly interested in the aesthetics of fairy tales before then, the class really cemented my ongoing intellectual, academic, and creative interest in these cultural narratives and their retellings 
 
-Below is a PDF of a table documenting the metadata decisions behind the fields that describe each of the fairy tale objects:
-{% include feature/pdf.html objectid="./assets/pdf/map_pdf.pdf" width="75" %}
+This digital library is a collection of these tales, a fruitful gathering of reimaginative potential. 
+
+For more context on why fairy tales are important in the present, check out the following interview with [Yale University Press](https://yalebooks.yale.edu/2026/04/20/are-fairy-tales-the-missing-puzzle-piece-to-hope/).
+
+{% include feature/pdf.html objectid="./assets/pdf/yale_fairy_hope.pdf" width="75" %}
